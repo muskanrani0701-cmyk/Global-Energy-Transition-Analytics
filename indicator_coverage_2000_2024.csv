@@ -1,0 +1,12 @@
+Indicator,Available_Records,Missing_Records,Coverage_Percentage
+electricity_generation_twh,6122,202,96.81
+renewables_electricity_twh,6122,202,96.81
+solar_electricity_twh,6104,220,96.52
+wind_electricity_twh,5898,426,93.26
+hydro_electricity_twh,6028,296,95.32
+coal_electricity_twh,6038,286,95.48
+gas_electricity_twh,5942,382,93.96
+oil_electricity_twh,6121,203,96.79
+electricity_carbon_intensity_gco2eq_per_kwh,5896,428,93.23
+population,5760,564,91.08
+gdp,3800,2524,60.09

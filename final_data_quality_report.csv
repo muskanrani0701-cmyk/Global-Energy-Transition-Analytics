@@ -1,0 +1,22 @@
+Section,Metric,Result,Status
+Dataset,Country dataset rows,5468,Passed
+Dataset,Aggregate dataset rows,856,Passed
+Dataset,Country dataset columns,13,Passed
+Dataset,Aggregate dataset columns,12,Passed
+Duplicates,Country duplicates,0,Passed
+Duplicates,Aggregate duplicates,0,Passed
+Missing Values,country,0.0%,Available
+Missing Values,year,0.0%,Available
+Missing Values,iso_code,0.0%,Available
+Missing Values,electricity_generation_twh,3.13%,Missing values present
+Missing Values,renewables_electricity_twh,3.13%,Missing values present
+Missing Values,solar_electricity_twh,3.46%,Missing values present
+Missing Values,wind_electricity_twh,6.86%,Missing values present
+Missing Values,hydro_electricity_twh,4.85%,Missing values present
+Missing Values,coal_electricity_twh,4.66%,Missing values present
+Missing Values,gas_electricity_twh,6.42%,Missing values present
+Missing Values,oil_electricity_twh,3.15%,Missing values present
+Missing Values,electricity_carbon_intensity_gco2eq_per_kwh,3.6%,Missing values present
+Missing Values,population,0.71%,Missing values present
+Year Validation,Country reporting period,2000–2024,Passed
+Year Validation,Aggregate reporting period,2000–2024,Passed

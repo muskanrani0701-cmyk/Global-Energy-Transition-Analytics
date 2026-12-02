@@ -1,0 +1,7 @@
+Indicator,Available,Missing,Coverage_Percent
+renewables_electricity_twh,6122,202,96.81
+solar_electricity_twh,6104,220,96.52
+wind_electricity_twh,5898,426,93.26
+hydro_electricity_twh,6028,296,95.32
+other_renewables_excluding_bioenergy_electricity_twh,5894,430,93.2
+other_renewables_including_bioenergy_electricity_twh,6094,230,96.36
